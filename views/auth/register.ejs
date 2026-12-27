@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalSetu - Register</title>
+</head>
+<body>
+
+    <h1>Join LocalSetu</h1>
+    <p>Create your account</p>
+
+    <form action="/auth/register" method="POST">
+
+        <input type="text" name="name"
+            placeholder="Full Name" required>
+
+        <input type="email" name="email"
+            placeholder="Email Address" required>
+
+        <input type="tel" name="phone"
+            placeholder="Phone Number" required>
+
+        <input type="tel" name="whatsappNumber"
+            placeholder="WhatsApp Number" required>
+
+        <input type="text" name="locality"
+            placeholder="Your Locality" required>
+
+        <select name="role" required>
+            <option value="">Select Account Type</option>
+            <option value="customer">Customer</option>
+            <option value="provider">Service Provider</option>
+        </select>
+
+        <input type="password" name="password"
+            placeholder="Password (minimum 8 characters)" required>
+
+        <input type="password" name="confirmPassword"
+            placeholder="Confirm Password" required>
+
+        <button type="submit">Create Account</button>
+
+    </form>
+
+</body>
+</html>

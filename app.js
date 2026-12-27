@@ -3,6 +3,8 @@ const path = require("path");
 const helmet = require("helmet");
 
 const app = express();
+const authRoutes = require("./routes/authRoutes");
+
 
 // View Engine
 app.set("view engine", "ejs");
@@ -18,6 +20,7 @@ app.use(express.static(path.join(__dirname, "public")));
 
 // Routes
 app.use("/", require("./routes"));
+app.use("/auth", authRoutes);
 
 // 404 Handler
 app.use((req, res) => {
